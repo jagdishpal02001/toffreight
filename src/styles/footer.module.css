@@ -1,0 +1,131 @@
+.footerHeader {
+  gap: 80px;
+  margin-top: 24px;
+  background-color: black;
+  color: white;
+  padding: 20px 80px;
+  display: grid;
+  grid-template-columns: 0.7fr 2fr 0.7fr;
+}
+
+.companyName {
+  display: flex;
+}
+.companyName img {
+  margin-right: 16px;
+}
+
+.footerDiscalimer {
+  background-color: black;
+  margin: 0px 80px;
+  padding: 20px 0px;
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid rgb(212, 210, 210);
+  gap: 40px;
+  color: white;
+}
+
+.supportLinks {
+  display: flex;
+  gap: 8px;
+}
+
+.supportLinks a {
+  text-decoration: none;
+  color: grey;
+}
+
+.supportLinks a:hover {
+  color: blue;
+}
+.footerDiscalimerParent {
+  background-color: black;
+}
+
+.footerLinks {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 20px;
+}
+
+.footerLinks button {
+  border: none;
+  background-color: transparent;
+  color: white;
+  padding: 0;
+}
+
+.footerLinks button:hover {
+  color: rgb(202, 202, 202);
+}
+
+.getLatestOffers {
+  display: flex;
+  flex-direction: column;
+}
+
+.getLatestOffers h6 {
+  font-weight: 600;
+}
+
+.getLatestOfferHeading {
+  display: flex;
+  gap: 8px;
+  margin-left: 8px;
+}
+
+.getLatestOfferInput {
+  display: flex;
+  padding: 6px 14px;
+  border: 1px solid white;
+  border-radius: 20px;
+  justify-content: space-between;
+}
+
+.getLatestOfferInput input {
+  border: none;
+  background-color: transparent;
+  caret-color: white;
+  color: white;
+}
+
+.getLatestOfferInput button {
+  background: none;
+  border: none;
+}
+
+.getLatestOfferInput input:focus-visible {
+  border: none;
+  outline: none;
+}
+
+.getLatestOfferInput input::placeholder {
+  font-size: 14px;
+  color: white;
+}
+
+@media only screen and (max-width: 850px) {
+  .footerHeader {
+    grid-template-columns: 0.5fr 0.5fr;
+    gap: 20px;
+  }
+}
+
+@media only screen and (max-width: 600px) {
+  .footerHeader {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 12px 32px;
+    align-items: center;
+  }
+
+  .footerDiscalimer {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin: 0px 32px;
+    align-items: center;
+  }
+}

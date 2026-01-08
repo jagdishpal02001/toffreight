@@ -1,0 +1,45 @@
+.headerSection {
+  display: grid;
+  place-items: center;
+}
+
+.contactBtn {
+  padding: 4px 12px;
+  border: 1px solid black;
+  border-radius: 18px;
+  background-color: black;
+  color: white;
+  transition: color 0.5s ease-in;
+  box-shadow: 0 4px 15px 0 rgb(181 181 181 / 75%);
+}
+
+.contactBtn:hover {
+  background-color: white;
+  color: black;
+}
+
+.cardsContainer {
+  display: flex;
+  margin: 32px 0px;
+  gap: 16px;
+}
+.cardContainer {
+  padding: 16px;
+  background-color: #f4f5f6;
+  border-radius: 16px;
+}
+
+.cardContainer img {
+  margin-top: 36px;
+  margin-bottom: 24px;
+}
+
+.cardContainer p {
+  color: #777e90;
+}
+
+@media only screen and (max-width: 600px) {
+  .cardsContainer {
+    flex-direction: column;
+  }
+}

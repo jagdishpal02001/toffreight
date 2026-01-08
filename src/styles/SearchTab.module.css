@@ -1,0 +1,43 @@
+.searchTabContainer {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.searchForm {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.inputGroup {
+  display: flex;
+  gap: 10px;
+}
+
+.swapButton {
+  align-self: center;
+}
+
+.selectIcon {
+  margin-right: 8px;
+}
+
+.searchButton {
+  margin-top: 20px;
+  background-color: black;
+  border-radius: 10px;
+}
+
+@media (max-width: 768px) {
+  .inputGroup {
+    flex-direction: column;
+  }
+
+  .swapButton {
+    margin: 10px 0;
+  }
+}

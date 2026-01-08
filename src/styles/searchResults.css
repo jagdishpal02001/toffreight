@@ -1,0 +1,35 @@
+.routeCard {
+    transition: transform 0.2s ease-in-out;
+  }
+  
+  .routeCard:hover {
+    transform: translateY(-2px);
+  }
+  
+  .providerLogo {
+    width: 32px;
+    height: 32px;
+    object-fit: contain;
+  }
+  
+  .expiredBadge {
+    background-color: rgba(239, 68, 68, 0.1);
+    color: rgb(239, 68, 68);
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 0.75rem;
+  }
+  
+  .routeLine {
+    height: 2px;
+    background: linear-gradient(90deg, #3b82f6 0%, #3b82f6 100%);
+  }
+  
+  .routePoint {
+    width: 12px;
+    height: 12px;
+    background-color: #3b82f6;
+    border-radius: 50%;
+  }
+  
+  

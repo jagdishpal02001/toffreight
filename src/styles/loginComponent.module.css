@@ -1,0 +1,181 @@
+.loginCompContainer {
+  background: linear-gradient(
+      195.6deg,
+      rgba(236, 248, 252, 0.84) 37.16%,
+      rgba(236, 248, 252, 0.81453) 37.16%,
+      rgba(236, 248, 252, 0) 67.78%
+    ),
+    url("https://cdn.nos.nl/image/2020/06/03/653608/1280x720a.jpg");
+  height: 100vh;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding: 20vh 55vh;
+}
+
+.loginCompBody {
+  display: flex;
+  flex-direction: column;
+  justify-items: center;
+  background-color: #ffffff;
+  padding: 20px 120px 0px 120px;
+  border-radius: 20px;
+}
+
+.loginCompBody h2 {
+  text-align: center;
+}
+
+.loginCompBody h6 {
+  text-align: center;
+  color: rgb(107, 107, 107);
+}
+
+.loginCompOptions {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 24px;
+  justify-content: center;
+}
+
+.loginCompOptions button {
+  margin: 20px 0px;
+  border: 2px solid rgb(214, 214, 214);
+  padding: 8px 16px;
+  border-radius: 20px;
+  background-color: #ffffff;
+  font-weight: 500;
+  transition: all 0.3s ease-in-out;
+}
+
+.highlightedBtn {
+  border: 2px solid black !important;
+}
+
+.loginCompForm input {
+  border: 2px solid #d8d8d8;
+  padding: 8px 16px;
+  border-radius: 20px;
+  margin-bottom: 12px;
+  width: 100%;
+  padding-right: 30px;
+}
+
+.loginBtn {
+  padding: 8px 0px !important;
+  border-radius: 20px !important;
+  background-color: #000000 !important;
+  color: #ffffff !important;
+  width: 100%;
+}
+
+.signupBtn {
+  padding: 8px 0px !important;
+  border-radius: 20px !important;
+  background-color: #000000 !important;
+  color: #ffffff !important;
+  margin-bottom: 40px !important;
+}
+
+.loginSSO {
+  margin: 30px 0px;
+  color: #777e90;
+  text-align: center;
+}
+
+.loginSSO button {
+  display: flex;
+  align-items: end;
+  width: 100%;
+  color: #ffffff;
+  background-color: #3b71fe;
+  padding: 8px 0px;
+  border-radius: 20px;
+  border: 1px solid transparent;
+}
+
+.loginSignupSwitch {
+  display: flex;
+  gap: 6px;
+  align-self: center;
+}
+
+.loginSignupSwitch a {
+  text-decoration: none;
+  color: #000000;
+}
+
+.loginSignupSwitch a:hover {
+  font-weight: 600;
+}
+
+.namColContainer {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: 0.5fr 0.5fr;
+  margin-top: 30px;
+}
+
+.loginPassInput {
+  position: relative;
+  width: 100%;
+}
+
+.loginPassInput img {
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-80%);
+  cursor: pointer;
+}
+
+.SignupForm input {
+  border: 2px solid #d8d8d8;
+  padding: 8px 16px;
+  border-radius: 20px;
+  margin-bottom: 12px;
+  width: 100%;
+  padding-right: 30px;
+}
+
+.phoneNoInput {
+  margin-bottom: 12px;
+}
+
+.phoneNoInput input {
+  width: 100% !important;
+  height: 45px !important;
+  border-radius: 20px !important;
+  border: 2px solid #d8d8d8 !important;
+}
+
+.phoneNoInput input:focus {
+  box-shadow: none;
+  border: 2px solid #000000 !important;
+}
+
+@media only screen and (max-width: 576px) {
+  .loginCompContainer {
+    padding: 12vh 10px;
+  }
+
+  .loginCompBody {
+    padding: 20px 40px 0px 40px;
+    background-color: rgba(255, 255, 255, 0.8);
+  }
+  .namColContainer {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+}
+
+@media only screen and (min-width: 577px) and (max-width: 1600px) {
+  .loginCompContainer {
+    padding: 16vh 10px;
+  }
+
+  .loginCompBody {
+    padding: 20px 20% 0px 20%;
+    background-color: rgba(255, 255, 255, 0.8);
+  }
+}

@@ -1,0 +1,127 @@
+.formContainer {
+  padding: 0px 60px 20px 60px;
+  margin-top: 40px;
+  margin-bottom: 40px;
+  background: #fcfcfd;
+  border-radius: 24px;
+}
+
+.formContainer button {
+  padding: 0;
+  padding-top: 40px;
+  padding-bottom: 30px;
+  margin-right: 20px;
+  color: #23262f;
+}
+
+.FormInnerContainer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.InputElementTitle {
+  display: flex;
+  flex-direction: column;
+}
+
+.InputElementTitle h3 {
+  font-weight: 600;
+}
+
+.InputElementTitle input {
+  border: none;
+  width: 120px;
+  background-color: transparent;
+}
+
+.InputElementTitle input:focus-visible {
+  outline: none;
+}
+
+.InputElementContainer img {
+  margin-right: 12px;
+}
+
+.InterchangeBtn {
+  place-self: center;
+  width: 50px;
+}
+
+.InterchangeBtn img {
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+}
+
+.InterchangeBtn img:hover {
+  width: 42px;
+  height: 42px;
+  cursor: pointer;
+}
+
+.InputElementContainer {
+  display: flex;
+}
+
+.SearchBtnImg {
+  height: 65px;
+}
+
+.SearchBtnImg img {
+  width: 60px;
+  height: 60px;
+  margin: 2.5px 0px;
+}
+
+.SearchBtnImg img:hover {
+  cursor: pointer;
+  width: 63px;
+  height: 63px;
+}
+
+@media only screen and (max-width: 576px) {
+  .FormInnerContainer {
+    flex-direction: column;
+    place-items: center;
+  }
+
+  .SearchBtnImg {
+    place-self: center;
+  }
+}
+
+
+.inputWrapper {
+  position: relative;
+  width: 100%;
+}
+
+.suggestions {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  max-height: 200px;
+  overflow-y: auto;
+  z-index: 1000;
+}
+
+.suggestionItem {
+  padding: 8px 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.suggestionItem:hover {
+  background-color: #f5f5f5;
+}
+
+.suggestionItem img {
+  object-fit: contain;
+}

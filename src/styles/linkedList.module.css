@@ -1,0 +1,17 @@
+.LinkListContainer {
+  padding: 2px;
+}
+
+.LinksContainer {
+  display: flex;
+  flex-direction: column;
+}
+
+.LinksContainer a {
+  margin-bottom: 16px;
+  text-decoration: none;
+  color: white;
+}
+.LinksContainer a:hover {
+  color: grey;
+}

@@ -1,0 +1,126 @@
+.NewsUpdatesContainer {
+  margin: 20px 80px;
+}
+.NewsUpdatesContainer h2 {
+  display: grid;
+  place-items: center;
+  font-weight: 600;
+  margin-bottom: 40px;
+}
+.NewsUpdatesCardsContainer {
+  margin: 5% 18%;
+}
+
+.NewsUpdatesCardContainer {
+  padding: 0px 20px;
+  max-width: 370px;
+}
+
+.NewsUpdatesCardImage {
+  width: 100%;
+  height: 250px;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+  transition: all 0.3s ease-in;
+}
+
+.NewsUpdatesCardDesc {
+  padding: 20px;
+  background-color: rgb(250, 250, 250);
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+  border-right: 1px solid rgb(230, 230, 230);
+  border-left: 1px solid rgb(230, 230, 230);
+  border-bottom: 1px solid rgb(230, 230, 230);
+}
+
+.NewsUpdatesCardDetails {
+  display: flex;
+  gap: 6px;
+}
+
+.NewsUpdatesCardDetail {
+  display: flex;
+  gap: 6px;
+}
+
+.NewsUpdatesCardDetail h3 {
+  font-size: 12px;
+  justify-self: center;
+}
+
+.NewsUpdatesViewDetailButton {
+  position: absolute;
+  margin-top: -135px;
+  margin-left: 70px;
+  border: none;
+  background-color: black;
+  color: white;
+  border-radius: 20px;
+  padding: 4px 12px;
+  font-size: 12px;
+}
+
+.NewsUpdatesTag {
+  position: absolute;
+  margin-top: -235px;
+  margin-left: 15px;
+  border: none;
+  background-color: #23262f;
+  color: white;
+  border-radius: 20px;
+  font-size: 10px;
+  padding: 4px 10px;
+  text-transform: uppercase;
+}
+
+.SliderButtonContainer {
+  display: grid;
+  place-items: center;
+  margin-top: 20px;
+}
+
+.SliderButtonContainer button {
+  margin: 0px 4px;
+  padding: 12px 14px;
+  border-radius: 30px;
+  background-color: transparent;
+  color: rgb(126, 126, 126);
+}
+
+@media only screen and (max-width: 576px) {
+  .NewsUpdatesContainer {
+    margin: 20px 10px;
+  }
+  .NewsUpdatesCardsContainer {
+    margin: 5% 5%;
+  }
+  .NewsUpdatesContainer h2 {
+    margin-bottom: 20px;
+  }
+
+  .NewsUpdatesViewDetailButton {
+    margin-top: -135px;
+    margin-left: 125px;
+  }
+}
+
+@media only screen and (min-width: 577px) and (max-width: 768px) {
+  .NewsUpdatesCardsContainer {
+    margin: 5% -18%;
+  }
+  .NewsUpdatesViewDetailButton {
+    margin-top: -135px;
+    margin-left: 125px;
+  }
+}
+
+@media only screen and (min-width: 769px) and (max-width: 1024px) {
+  .NewsUpdatesCardsContainer {
+    margin: 5% -3%;
+  }
+  .NewsUpdatesViewDetailButton {
+    margin-top: -135px;
+    margin-left: 125px;
+  }
+}

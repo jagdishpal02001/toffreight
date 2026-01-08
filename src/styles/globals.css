@@ -1,0 +1,136 @@
+body {
+  margin: 0;
+  color: var(--foreground);
+  background: var(--background);
+  /* font-family: Verdana, Geneva, Tahoma, sans-serif; */
+}
+
+.carousel-item .carouselImageItem {
+  height: 900px;
+  background-position: center;
+  background-size: cover;
+}
+
+.carousel-item .carouselCaptionAtTop {
+  bottom: 20rem;
+}
+
+.carousel-item .carouselCaptionAtTop h1 {
+  font-size: 96px;
+  color: black;
+  font-weight: 600;
+}
+
+.carousel-item .carouselCaptionAtTop p {
+  font-size: 24px;
+  color: black;
+}
+
+.carousel-item .carouselCaptionAtTop button {
+  padding: 8px 24px;
+  border: 1px solid black;
+  border-radius: 18px;
+  background-color: black;
+  color: white;
+}
+
+.carousel-item .carouselCaptionAtTop button:hover {
+  background-color: white;
+  color: black;
+}
+
+.carousel-indicators button {
+  width: 10px !important;
+  height: 10px !important;
+  bottom: 160px;
+  border: 1px transparent !important;
+  border-radius: 51px !important;
+}
+
+.carousel-indicators .active {
+  background-color: black !important;
+}
+
+.blurTheBackground {
+  filter: blur(8px);
+  -webkit-filter: blur(1px);
+}
+
+.slick-prev,
+.slick-next {
+  top: auto;
+  bottom: 25px;
+  right: 35px;
+  z-index: 10;
+}
+
+.slick-prev {
+  left: 30px;
+}
+
+.slick-next {
+  right: 30px;
+}
+
+.MuiTabs-flexContainer .Mui-selected {
+  font-weight: 600 !important;
+  color: #23262f !important;
+}
+
+.MuiTabs-indicator {
+  background-color: #23262f;
+}
+
+/* Phone Input Styles*/
+.react-tel-input .flag-dropdown {
+  margin: 0.1rem !important;
+  border-bottom-left-radius: 19px !important;
+  border-top-left-radius: 19px !important;
+  border-left: 1px solid #d8d8d8 !important;
+  border-right: 2px solid #d8d8d8 !important;
+  border-bottom: 0px !important;
+  border-top: 0px !important;
+}
+
+.react-tel-input .flag-dropdown.open .selected-flag {
+  border-radius: 20px !important;
+}
+
+.flag-dropdown .selected-flag:hover {
+  border-bottom-left-radius: 20px;
+  border-top-left-radius: 20px;
+}
+/* Phone Input Styles*/
+
+.InputFieldBorderRed {
+  border: 2px solid rgb(195, 43, 43) !important;
+}
+
+@media only screen and (max-width: 576px) {
+  .carousel-item .carouselCaptionAtTop h1 {
+    font-size: 64px;
+    color: black;
+    font-weight: 600;
+  }
+  .carousel-item .carouselImageItem {
+    overflow: auto;
+    height: 720px;
+    border-radius: 20px;
+  }
+  .carousel-item .carouselCaptionAtTop {
+    bottom: 10rem;
+  }
+
+  .carousel-item {
+    margin: 90px 10px 0px 10px;
+    width: 95% !important;
+  }
+}
+
+* {
+  text-decoration: none !important;
+}
+
+.MuiDrawer-modal .MuiDrawer-paperAnchorRight {
+  background-color: black;
+}
